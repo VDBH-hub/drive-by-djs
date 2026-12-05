@@ -1,0 +1,1 @@
+const C='drive-v11';self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./index.html','./map.jpg','./car.jpg','./album.jpg','./icon.png','./manifest.json']))));self.addEventListener('fetch',e=>{if(new URL(e.request.url).origin===location.origin)e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});
